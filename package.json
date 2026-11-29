@@ -4,7 +4,7 @@
   "description": "proyecto JePaFe Net - youtube - crear servidor web con node.js y express",
   "main": "index.js",
   "scripts": {
-    "star": "node index.js",
+    "start": "node index.js",
     "dev": "nodemon index.js"
   },
   "author": "Abel Morales",
